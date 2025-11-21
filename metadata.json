@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MediSure - Health Insurance Management",
+  "description": "A comprehensive, AI-powered health insurance platform featuring plan comparison, instant quotes, policy management, and Gemini-powered assistance for claims and document analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
